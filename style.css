@@ -1,0 +1,99 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f4f4f9;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: #000;
+    color: white;
+    padding: 8px;
+    z-index: 100;
+    transition: top 0.3s;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+.main-nav {
+    display: inline-block;
+    width: 80%;
+    vertical-align: middle;
+    text-align: right;
+}
+
+.main-nav a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.main-nav img {
+    width: 10%;
+    height: auto;
+    vertical-align: middle;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 40%);
+    justify-content: space-around; 
+    align-items: start;       
+    row-gap: 30px;                 
+    margin-top: 20px;
+}
+
+.grid img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: #fff;
+    padding: 40px 20px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+
+.flex-item {
+    flex: 1 1 100%;
+    max-width: 800px;
+}
+.phone-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.phone-badge {
+    background: #ff4757;
+    color: white;
+    display: inline-block;
+    padding: 3px 10px;
+    font-size: 12px;
+    border-radius: 4px;
+    margin: 10px 0;
+}
+
+.highlight-box {
+    background: #eccc68;
+    padding: 10px;
+    border-left: 4px solid #ffa502;
+    margin-top: 10px;
+    font-size: 14px;
+}
